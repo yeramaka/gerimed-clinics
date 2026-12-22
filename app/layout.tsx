@@ -71,6 +71,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${poppins.variable} ${caveat.variable} h-full`}>
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WD68PLNZ" />
+        <script>{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag('js', new Date());
+        `}</script>
+      </head>
       <body className="min-h-full bg-background font-sans text-foreground antialiased">
         <a href="#main-content" className="sr-only fixed left-4 top-4 z-[100] rounded-md bg-brand-forest px-5 py-3 font-semibold text-white focus:not-sr-only focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold">Skip to content</a>
         {children}
